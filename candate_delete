@@ -1,0 +1,12 @@
+<?php
+include'connection.php';
+$candidateid=$_GET['id'];
+$sql="DELETE FROM candidate_result where candidateid='$candidateid'";
+$result=mysqli_query($conn,$sql);
+if($result){
+    echo "<script>alert('are you sure you want to delete data'); window.location='#'</script>";
+}
+else{
+    echo "not deleted";
+}
+?>
